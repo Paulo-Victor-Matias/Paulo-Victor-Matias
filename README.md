@@ -52,7 +52,9 @@ Passei mais de uma década na gestão comercial de seguradoras (SulAmérica, Zur
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [**fraud-analytics-data-platform**](https://github.com/Paulo-Victor-Matias/fraud-analytics-data-platform) | Plataforma de dados com **quase 1,8 milhão de registros abertos da SUSEP** e uma base de fraude em cartão. Ingestão, camadas Bronze e Silver, carga no Postgres e análises de sinistralidade com CTE e Window Functions. Desenvolvido em sprints documentadas. | Python, PySpark, PostgreSQL, Docker, SQL |
+| [**livro-caixa**](https://github.com/Paulo-Victor-Matias/livro-caixa) | App para motorista de Uber e 99 saber quanto sobra de verdade: turnos, custos do carro, R$/km mínimo e metas. Camadas Bronze, Silver e Gold com regras de negócio em dbt, testes e CI. | Python, PostgreSQL (Supabase), dbt, Streamlit, Docker, GitHub Actions |
+| [**pryartecroche**](https://github.com/Paulo-Victor-Matias/pryartecroche) | Catálogo online de um negócio real de crochê: filtro por categoria, pedido pelo WhatsApp e cadastro das peças pelo celular. | Next.js, TypeScript, Supabase, Vercel |
+| [**fraud-analytics-data-platform**](https://github.com/Paulo-Victor-Matias/fraud-analytics-data-platform) | Plataforma de dados com **quase 1,8 milhão de registros abertos da SUSEP** e uma base de fraude em cartão. Ingestão, camadas Bronze e Silver, carga no Postgres e análises de sinistralidade com CTE e Window Functions. Em desenvolvimento, em sprints documentadas. | Python, PySpark, PostgreSQL, Docker, SQL |
 | [**Projeto_dados_Loja**](https://github.com/Paulo-Victor-Matias/Projeto_dados_Loja) | Pipeline Medallion completo para uma loja de amigurumi: clientes, estoque e vendas, com flags de qualidade, deduplicação e tabelas Gold para dashboard. | Databricks, PySpark, Delta Lake, Unity Catalog |
 | [**desafio_camadas_dados**](https://github.com/Paulo-Victor-Matias/desafio_camadas_dados) | Meu primeiro pipeline Bronze → Silver → Gold: schema explícito, limpeza, padronização e agregações analíticas. | Databricks, PySpark, Delta Lake |
 | [**Python_Exercicios_Nivelamento_DataLab**](https://github.com/Paulo-Victor-Matias/Python_Exercicios_Nivelamento_DataLab) | Minhas soluções do nivelamento de Python do Data Lab UFU. | Python, Jupyter |
@@ -67,11 +69,20 @@ Passei mais de uma década na gestão comercial de seguradoras (SulAmérica, Zur
       jun     Início da fraud-analytics-data-platform (dados SUSEP)
       out     Entrada no Data Lab UFU
       nov     Trilha Associate Data Engineer in SQL concluída (DataCamp)
-      agora   Camada Gold, orquestração com Airflow e certificação Databricks
+      dez     Livro-caixa do motorista no ar (Postgres, dbt e Streamlit)
+      agora   Modelagem da camada Gold e certificação Databricks
 ```
 
 ---
 
+## 🌱 No momento
+
+- 🔭 Evoluindo a **fraud-analytics-data-platform** para a camada Gold e orquestração
+- 📚 Estudando para a certificação **Databricks Data Engineer Associate**
+- 🗣️ Desenvolvendo o inglês no dia a dia
+- 🤝 Aberto a conversar sobre dados, seguros e oportunidades. Me chama no [LinkedIn](https://www.linkedin.com/in/pv-matias-ferreira)!
+
+<p align="center"><i>"Os dados sempre contaram a história do negócio. Agora eu aprendo a construir o caminho até eles."</i></p>
 ## 🌱 No momento
 
 - 🔭 Evoluindo a **fraud-analytics-data-platform** para a camada Gold e orquestração
