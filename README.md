@@ -83,11 +83,3 @@ Passei mais de uma década na gestão comercial de seguradoras (SulAmérica, Zur
 - 🤝 Aberto a conversar sobre dados, seguros e oportunidades. Me chama no [LinkedIn](https://www.linkedin.com/in/pv-matias-ferreira)!
 
 <p align="center"><i>"Os dados sempre contaram a história do negócio. Agora eu aprendo a construir o caminho até eles."</i></p>
-## 🌱 No momento
-
-- 🔭 Evoluindo a **fraud-analytics-data-platform** para a camada Gold e orquestração
-- 📚 Estudando para a certificação **Databricks Data Engineer Associate**
-- 🗣️ Desenvolvendo o inglês no dia a dia
-- 🤝 Aberto a conversar sobre dados, seguros e oportunidades. Me chama no [LinkedIn](https://www.linkedin.com/in/pv-matias-ferreira)!
-
-<p align="center"><i>"Os dados sempre contaram a história do negócio. Agora eu aprendo a construir o caminho até eles."</i></p>
